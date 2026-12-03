@@ -232,6 +232,8 @@ async def readiness_check():
     """Readiness probe: answers 'Can this instance serve requests safely?'"""
     try:
         from app.core.operational_readiness import (
+import utils.transport
+import utils.session
             database_ready,
             production_dependency_status,
         )
