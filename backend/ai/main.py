@@ -15,6 +15,8 @@ from ai.routes.safety_routes import router as safety_router
 from app.api.dependencies import get_current_active_user
 from app.core.config import settings
 
+import utils.transport
+import utils.session
 app = FastAPI(
     title="MedFlow Guardian AI Intelligence Layer",
     description=(
